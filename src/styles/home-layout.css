@@ -1,0 +1,73 @@
+@layer base {
+  :root {
+    --studio-brand-blue: #3062ff;
+    --studio-text-primary: #0f172a;
+    --studio-text-secondary: #6b7280;
+    --studio-safe-x: 96px;
+    --studio-safe-y: 72px;
+    --studio-content-max: 1440px;
+  }
+
+  .home-page {
+    font-family: "Inter", "Alibaba PuHuiTi 3.0", "Alibaba PuHuiTi", "PingFang SC", "Noto Sans SC", sans-serif;
+  }
+
+  .home-content-container {
+    width: min(var(--studio-content-max), calc(100vw - (var(--studio-safe-x) * 2)));
+    max-width: var(--studio-content-max);
+    margin: 0 auto;
+    position: relative;
+  }
+
+  .home-section {
+    position: relative;
+    min-height: 100vh;
+    overflow: hidden;
+  }
+
+  .home-section-bg {
+    position: absolute;
+    inset: 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+  }
+
+  .home-stage {
+    position: relative;
+    min-height: 100vh;
+    padding-top: var(--studio-safe-y);
+  }
+
+  .works-grid {
+    grid-template-columns: repeat(4, minmax(240px, 1fr));
+  }
+}
+
+@media (max-width: 1599px) {
+  :root {
+    --studio-safe-x: 72px;
+  }
+}
+
+@media (max-width: 1279px) {
+  :root {
+    --studio-safe-x: 48px;
+    --studio-safe-y: 64px;
+  }
+
+  .works-grid {
+    grid-template-columns: repeat(2, minmax(240px, 1fr));
+  }
+}
+
+@media (max-width: 959px) {
+  :root {
+    --studio-safe-x: 24px;
+    --studio-safe-y: 56px;
+  }
+
+  .works-grid {
+    grid-template-columns: 1fr;
+  }
+}

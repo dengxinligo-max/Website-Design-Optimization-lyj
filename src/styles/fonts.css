@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap');
+
+@font-face {
+  font-family: "Alibaba PuHuiTi 3.0";
+  src:
+    local("Alibaba PuHuiTi 3.0"),
+    local("AlibabaPuHuiTi-3-45-Light"),
+    local("AlibabaPuHuiTi-3-55-Regular"),
+    local("AlibabaPuHuiTi-3-65-Medium");
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+}
