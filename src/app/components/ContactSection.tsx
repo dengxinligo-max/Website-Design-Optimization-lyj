@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { motion } from "motion/react";
-import imgContactBg from "figma:asset/dd7316ab932e9910f28742c35500c20eee5890bf.png";
+import imgContactBg from "figma:asset/contact-background-final.png";
 
 const PhoneIcon = () => (
   <svg width="52" height="52" viewBox="0 0 83 83" fill="none">
@@ -158,23 +158,25 @@ export function ContactSection() {
   return (
     <section
       id="contact"
-      className="home-section"
+      className="home-section contact-cover"
       style={{ scrollMarginTop: 72 }}
     >
       <div
         className="home-section-bg"
         style={{
           backgroundImage: `url(${imgContactBg})`,
-          backgroundPosition: "calc(50% + 248px) center",
+          backgroundPosition: "center center",
         }}
       />
+      <div className="contact-brand-mask" aria-hidden="true" />
+      <div className="contact-portfolio-mask" aria-hidden="true" />
 
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: "-120px" }}
         transition={{ duration: 0.45, ease: "easeOut" }}
-        className="home-content-container home-stage"
+        className="contact-content home-content-container home-stage"
         style={{ minHeight: 1200, paddingTop: 0 }}
       >
         <motion.div

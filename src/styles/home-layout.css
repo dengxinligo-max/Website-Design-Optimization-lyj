@@ -42,6 +42,39 @@
   .works-grid {
     grid-template-columns: repeat(4, minmax(240px, 1fr));
   }
+
+  .contact-cover {
+    aspect-ratio: 16 / 9;
+    min-height: 0;
+  }
+
+  .contact-content {
+    display: none;
+  }
+
+  .contact-brand-mask,
+  .contact-portfolio-mask {
+    position: absolute;
+    z-index: 1;
+    pointer-events: none;
+  }
+
+  .contact-brand-mask {
+    left: 2.8%;
+    top: 4.6%;
+    width: 8.7%;
+    height: 5.2%;
+    background: linear-gradient(135deg, #f7f7f8 0%, #eff0f3 100%);
+  }
+
+  .contact-portfolio-mask {
+    right: 1.7%;
+    top: 4.7%;
+    width: 8.4%;
+    height: 14.2%;
+    background: rgba(248, 250, 255, 0.96);
+    backdrop-filter: blur(18px);
+  }
 }
 
 @media (max-width: 1599px) {
